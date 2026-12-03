@@ -1,0 +1,12 @@
+{
+  "name": "Yumi Music Player",
+  "short_name": "Yumi",
+  "description": "مشغل موسيقى ويب عربي للبحث والتشغيل وإدارة المفضلة والملفات المحلية.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1518",
+  "theme_color": "#0b1518",
+  "lang": "ar",
+  "dir": "rtl"
+}
